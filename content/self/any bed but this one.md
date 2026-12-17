@@ -1,9 +1,9 @@
 +++
 date = '2022-11-29'
-title = 'Any Bed Except This One'
+title = 'Any Bed But This One'
 +++
 
-**Any Bed Except This One**
+**Any Bed But This One**
 
 i imagine aromas of spring blossoms blooming
 several miles away from my house
