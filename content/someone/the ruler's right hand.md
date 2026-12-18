@@ -1,9 +1,9 @@
 +++
 date = '2026-12-17'
-title = 'Ruler (untitled)'
+title = 'The Ruler's Right Hand'
 +++
 
-**Ruler (untitled)**
+**The Ruler's Right Hand**
 
 the merciless conqueror who laid claim to my soul
 looked fearlessly up toward world domination

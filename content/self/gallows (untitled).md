@@ -11,7 +11,7 @@ kicked up, wishing wishes so shallow
 that someday i'd find my old house that they took
 
 still standing with creaking wood floorboards
-growing mold on its cold. worn out walls 
+growing mold on its cold, worn out walls 
 but maybe that safe place is no more
 torn down by the town to make space for huge halls
 

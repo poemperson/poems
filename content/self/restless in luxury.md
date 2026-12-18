@@ -15,7 +15,7 @@ returns in black to haunt me now and then
 i stare through foggy windows in my mind
 and ask myself these questions yet again:
 
-should not the placid life that I've achieved
+should not the placid life that i've achieved
 create a state of peace and sweet release?
 how must i see the blessings i've received 
 to make this melancholic longing cease?

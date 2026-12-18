@@ -1,9 +1,9 @@
 +++
 date = '2026-12-17'
-title = 'Chat (untitled)'
+title = 'Muse for a Moment'
 +++
 
-**Chat (untitled)**
+**Muse for a Moment**
 
 my muse for a moment,
 have you time for a chat?
