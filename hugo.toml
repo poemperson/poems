@@ -2,7 +2,7 @@ baseURL = 'https://poems-by.me/'
 languageCode = 'en-us'
 title = 'Poems by Me'
 pluralizeListTitles = false
-canonifyURLs = true
+canonifyURLs = false
 relativeURLs = false
 ignoreFiles = ['(?i)(^|[/\\])unpublished([/\\]|$)']
 
