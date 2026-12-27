@@ -1,13 +1,28 @@
-<!DOCTYPE html>
-<html>
+{{ define "main" }}
+<div class="poem-top">
+  <a class="back-link" href="{{ .CurrentSection.RelPermalink }}">← {{ .CurrentSection.Title }}</a>
+</div>
 
-<head>
-    <meta charset="utf-8">
-    <title>{{ .Title }}</title>
-</head>
+<article class="poem-body">
+  {{ .Content }}
+</article>
 
-<body>
-    {{ .Content }}
-</body>
-
-</html>
+<nav class="poem-pager" aria-label="Poem navigation">
+  <div class="pager-slot pager-prev">
+    {{ with .PrevInSection }}
+    <a href="{{ .RelPermalink }}" class="pager-link">
+      <span class="pager-label">← previous</span>
+      <span class="pager-title">{{ .Title }}</span>
+    </a>
+    {{ end }}
+  </div>
+  <div class="pager-slot pager-next">
+    {{ with .NextInSection }}
+    <a href="{{ .RelPermalink }}" class="pager-link">
+      <span class="pager-label">next →</span>
+      <span class="pager-title">{{ .Title }}</span>
+    </a>
+    {{ end }}
+  </div>
+</nav>
+{{ end }}

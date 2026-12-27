@@ -1,24 +1,16 @@
-<!DOCTYPE html>
-<html>
+{{ define "main" }}
+<section class="list-section">
+  <header class="section-header">
+    <h1 class="section-title">{{ .Title }}</h1>
+    <span class="section-count">{{ len .Pages }} poems</span>
+  </header>
 
-<head>
-    <meta charset="utf-8">
-    <title>{{ .Title }}</title>
-</head>
-
-<body>
-    {{/* .Title will be the name of the current section */}}
-    <h1>{{ .Title }}</h1>
-
-    <ul>
-        {{/* Loop through all the pages within this section, sorted by date */}}
-        {{ range .Pages.ByDate.Reverse }}
-        <li>
-            <a href="{{ .RelPermalink }}">{{ .Title }}</a>
-        </li>
-        {{ end }}
-    </ul>
-
-</body>
-
-</html>
+  <ul class="poem-list">
+    {{ range .Pages.ByDate.Reverse }}
+    <li>
+      <a href="{{ .RelPermalink }}" class="poem-list-link">{{ .Title }}</a>
+    </li>
+    {{ end }}
+  </ul>
+</section>
+{{ end }}

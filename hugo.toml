@@ -4,6 +4,10 @@ title = 'Poems by Me'
 pluralizeListTitles = false
 canonifyURLs = true
 relativeURLs = false
+ignoreFiles = ['(?i)(^|[/\\])unpublished([/\\]|$)']
 
 [markup.goldmark.renderer]
 hardWraps = true
+
+[outputs]
+home = ["HTML", "JSON"]

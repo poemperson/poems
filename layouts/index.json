@@ -1,0 +1,5 @@
+{{- $urls := slice -}}
+{{- range .Site.RegularPages -}}
+  {{- $urls = $urls | append .RelPermalink -}}
+{{- end -}}
+{{- $urls | jsonify -}}

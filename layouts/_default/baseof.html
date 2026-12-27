@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} — {{ .Site.Title }}{{ end }}</title>
+  <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
+</head>
+<body data-index-url="{{ "index.json" | relURL }}">
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-title" href="{{ "" | relURL }}">{{ .Site.Title }}</a>
+      <nav class="site-nav" aria-label="Categories">
+        {{ range .Site.Sections.ByTitle }}
+          <a href="{{ .RelPermalink }}" class="nav-link{{ if and (not $.IsHome) (eq $.Section .Section) }} is-active{{ end }}">{{ .Title }}</a>
+        {{ end }}
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="action-btn" id="random-btn" aria-label="Random poem">random</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    {{ block "main" . }}{{ end }}
+  </main>
+
+  <script src="{{ "js/site.js" | relURL }}" defer></script>
+</body>
+</html>
