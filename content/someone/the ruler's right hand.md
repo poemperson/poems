@@ -1,6 +1,6 @@
 +++
 date = '2026-12-17'
-title = 'The Ruler's Right Hand'
+title = "The Ruler's Right Hand"
 +++
 
 **The Ruler's Right Hand**
